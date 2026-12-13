@@ -1,0 +1,13 @@
+{
+  "slug": "yoma-car-rental",
+  "name": "Yoma Car Rental",
+  "version": "1.0.0",
+  "requires": "6.4",
+  "tested": "6.9",
+  "requires_php": "8.2",
+  "url": "https://github.com/Yomal-Dulanjana/yoma-theme-releases/releases/tag/theme-v1.0.0",
+  "download_url": "https://github.com/Yomal-Dulanjana/yoma-theme-releases/releases/download/theme-v1.0.0/yoma-car-rental.zip",
+  "sha256": "4e81c489fba1ec655e838598bb4753ff2e902a6f4bc87f953295c7c49819d08c",
+  "last_updated": "2026-12-13T16:06:11.652Z",
+  "changelog": "<p>Yoma Car Rental Theme initial GitHub-updater release: Elementor Free &amp; Pro compatible design, native GitHub Release updater, and SHA-256 package verification.</p>"
+}
